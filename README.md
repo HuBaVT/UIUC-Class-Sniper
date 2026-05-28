@@ -43,6 +43,6 @@ The main engineering value of this project is not the domain itself, but the pra
 
 ## Copyright
 
-Copyright (c) 2026 Hongdi Ba. All rights reserved.
+Copyright (c) 2026 Hongdi Zheng. All rights reserved.
 
 This repository is shared publicly for portfolio and recruiting review only.
